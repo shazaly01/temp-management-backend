@@ -1,0 +1,1 @@
+import{e,o,J as s}from"./index.DMoqJPyd.js";const a={class:"w-full p-6 bg-surface-section/60 backdrop-blur-xl rounded-2xl border border-surface-border/50 shadow-lg transition-all duration-300"},c={__name:"AppCard",setup(t){return(r,l)=>(o(),e("div",a,[s(r.$slots,"default")]))}};export{c as _};
